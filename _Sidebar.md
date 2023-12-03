@@ -1,4 +1,4 @@
-<a href="https://lynnux.xyz/" target="_blank">
+<a href="https://lynnux.xyz/" target="_blank" align="center">
    <img src="https://img.shields.io/badge/-PORTFOLIO-black?logo=dialogflow&style=for-the-badge">
 </a>
 </p>
