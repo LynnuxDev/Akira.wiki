@@ -107,3 +107,144 @@ Clears all messages from a channel.
 | `a.nuke #general spam` | Clears all messages from #general with reason "spam". |
 
 ***
+
+# Prefix
+Changes Akira's command prefix.
+
+<p style="color:indianred;font-weight:700;">Note: <i style="color:lightgrey;font-weight:500;">the following prefix will still work.</i><BR>
+
+```
+@akira <command> - Mention prefix
+akira <command> - Name prefix
+UserPrefix <command> - user Prefix
+```
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `prefix` | `<New Prefix> {user/server}` | Change Akira's prefix. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.prefix !` | Changes the server Akira prefix to `!`. |
+| `a.prefix ! user` | Changes your personal Akira prefix to `!`. |
+| `a.prefix reset` | Resets Akira's prefix to a. |
+
+***
+
+# Recolor
+Changes the color of the given role.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `recolor` | `<role> <color> {reason}` | Changes the color of a role. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.recolor @members f47fff` | Clears all messages from #general. |
+| `a.recolor @members red yay` | Clears all messages from #general with reason "spam". |
+| `a.recolor @members none` | Removes the color of the @members role0 |
+
+***
+
+# Softban
+Bans and immediately unbans the given member.
+
+<p style="color:indianred;font-weight:700;">Note: <code style="font-size:small;color:lightblue;">Softbanning a member will clear 7 days of their messages from the server.</code></p>
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `softban` | `<user> {reason}` | Bans and immediately unbans the given member. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.softban @member Annoying` | kicks and removes all messages within 7 days from @member with reason "Annoying". |
+| `a.softban @member` | kicks and removes all messages within 7 days from @member. |
+
+***
+
+# Takerole
+Remove a role from a member.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `takerole` | `<user> <role>` | Remove a role from a member. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.takerole @Dark-LYNN @members` | Removes the @members role from @Dark-LYNN. |
+
+***
+
+# unban
+Unbans the given user.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `unban` | `<user> {reason}` | Unban a user from the server. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.unban @Dark-LYNN is not annoying` | Unbans a user @Dark-LYNN for reason "is not annoying". |
+
+***
+
+# Warn
+Issues a warning to the given member.
+
+
+```
+Akira has a limit of 20 warning per user, 
+if this limit is reached it will overwrite the previes warnings
+
+Warning 21 will overwrite warning 1, Warning 22 will overwite warning 2 etc...
+```
+
+<p style="color:indianred;font-weight:700;">Note: <code style="font-size:small;color:lightblue;">Akira will not automatically mute/kick/ban members based on the number of warnings issued.</code></p>
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `Warn` | `<user> {reason}` | Warns a user with the given reason. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.warn @Dark-LYNN spam` | Warn's @Dark-LYNN with reason spam. |
+
+***
+
+# Warnings
+Manage warnings issued with Akira's warn command.
+
+```
+Akira has a limit of 20 warning per user, 
+if this limit is reached it will overwrite the previes warnings
+
+Warning 21 will overwrite warning 1, Warning 22 will overwite warning 2 etc...
+```
+
+<p style="color:indianred;font-weight:700;">Note: <code style="font-size:small;color:lightblue;">Akira will not automatically mute/kick/ban members based on the number of warnings issued.</code></p>
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `warnings` | `<user>` | Show the warnings from a user. |
+| `warnings clear` | `<user>` | Clears all warnings from a user. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.warnings @Dark-LYNN` | Shows the warnings from @Dark-LYNN. |
+| `a.warnings clear @Dark-LYNN` | Clears all warnings from @Dark-LYNN. |
+
+***
