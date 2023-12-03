@@ -41,3 +41,69 @@ Quickly delete multiple messages from a channel.
 | ------- | ----------- |
 | `a.clean user @Dark-LYNN` | Clears all messages from @Dark-LYNN |
 | `a.clear akira #general` | Clears all messages in #general from Akira |
+
+***
+
+# Giverole
+Quickly assign a role to a member.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `giverole` | `<user> <role> {reason}` | Gives a user the mentioned role |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.giverole @Dark-LYNN @owner` | Gives @Dark-LYNN the @owner role |
+| `a.giverole Everyone @member` | Gives the @member role to everyone in the server. |
+
+***
+
+# Kick
+Kicks the given member from the server.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `kick` | `<user> {reason}` | Kicks the given member from the server. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.kick @Dark-LYNN Being annoying` | Kicks the user Dark-LYNN with reason "being annoying". |
+| `a.kick @Dark-LYNN` | Kicks the user Dark-LYNN without reason. |
+
+***
+
+# Nick
+Changes Akira's nickname in the server.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `nick` | `<New Name>` | Changes Akira's Nickname. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.nick That One Bot` | Changes Akira's nickname to "The One Bot". |
+| `a.nick reset` | Resets Akira's nickname to "Akira". |
+
+***
+
+# Nuke
+Clears all messages from a channel.
+
+### **Usage:**
+| Command | Options | Description |
+| ------- | ------- | ----------- |
+| `nuke` | `<channel> {reason}` | Clears all messages from a channel. |
+
+### **Example:**
+| Command | Description |
+| ------- | ----------- |
+| `a.nuke #general` | Clears all messages from #general. |
+| `a.nuke #general spam` | Clears all messages from #general with reason "spam". |
+
+***
